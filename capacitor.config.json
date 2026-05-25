@@ -1,0 +1,10 @@
+{
+  "appId": "com.collinz.school",
+  "appName": "Collinz School",
+  "webDir": "dist",
+  "server": {
+    "url": "https://collinz.app",
+    "androidScheme": "https",
+    "iosScheme": "https"
+  }
+}
